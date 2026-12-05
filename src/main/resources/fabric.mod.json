@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "chunkrandom",
+  "version": "1.0.0",
+  "name": "Random Chunk",
+  "description": "Новый чанк под игроком превращается в случайный блок.",
+  "environment": "*",
+  "mixins": ["chunkrandom.mixins.json"],
+  "depends": { "fabricloader": ">=0.19.5", "minecraft": "~26.3", "java": ">=25" }
+}
